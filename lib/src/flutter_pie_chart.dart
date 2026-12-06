@@ -14,6 +14,10 @@ import 'selected_style.dart';
 /// The chart is square and as wide as its constraints allow. It sweeps in
 /// on first build, and animates between old and new [pies] when they change.
 class FlutterPieChart extends StatefulWidget {
+  /// Creates a chart of [pies].
+  ///
+  /// [selected] must be null or an index in [pies], and [holeRadius] must be
+  /// between 0 and 0.9.
   const FlutterPieChart({
     super.key,
     required this.pies,
