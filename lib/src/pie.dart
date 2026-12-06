@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 /// Slices are sized by their share of the sum of all [value]s.
 @immutable
 class Pie {
+  /// Creates a slice. [value] must not be negative.
   const Pie({required this.color, required this.value, this.label})
       : assert(value >= 0, 'A pie value must not be negative.');
 
