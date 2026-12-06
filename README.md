@@ -8,11 +8,13 @@ An animated pie and donut chart for Flutter.
 - Screen readers announce each slice with its name and percentage.
 - No dependencies besides Flutter.
 
-![Screenshot 2021-11-29 120133](https://user-images.githubusercontent.com/75254562/143841189-a2715ac4-3156-47a4-b0c1-1e0f09e573fb.png)
-![Screenshot 2021-11-29 120200](https://user-images.githubusercontent.com/75254562/143841192-2190eb8a-e363-4510-aee8-471babcc4c56.png)
-![Screenshot 2021-11-29 120101](https://user-images.githubusercontent.com/75254562/143841195-0c4e886d-5f22-4003-b4c4-26e7b809f2c9.png)
-
-https://user-images.githubusercontent.com/75254562/143841160-91717ca9-95b6-4f0e-8de4-4b796ca6c62c.mp4
+<p>
+  <img src="https://raw.githubusercontent.com/AymBch/flutter_pie_chart/master/doc/screenshots/shuffle.gif" alt="Donut chart animating between values" width="300">
+</p>
+<p>
+  <img src="https://raw.githubusercontent.com/AymBch/flutter_pie_chart/master/doc/screenshots/donut-pop-out.png" alt="Donut chart with the selected slice popped out" width="260">
+  <img src="https://raw.githubusercontent.com/AymBch/flutter_pie_chart/master/doc/screenshots/pie-outline.png" alt="Pie chart with the selected slice outlined" width="260">
+</p>
 
 ## Install
 
