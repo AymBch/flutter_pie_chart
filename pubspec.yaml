@@ -24,3 +24,11 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^6.0.0
+
+screenshots:
+  - description: Donut chart animating between values.
+    path: doc/screenshots/shuffle.gif
+  - description: Donut chart with the selected slice popped out.
+    path: doc/screenshots/donut-pop-out.png
+  - description: Pie chart with the selected slice outlined.
+    path: doc/screenshots/pie-outline.png
